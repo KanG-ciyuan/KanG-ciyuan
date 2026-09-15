@@ -1,65 +1,125 @@
-# Hi, I'm Kang 👋
+# Kang — Kang Open-Source AI System
 
-**Building practical Agent Skills, collaboration protocols, and AI workflows for real-world work.**
+English | [简体中文](README.zh-CN.md)
 
-构建面向真实工作的 Agent Skills、多 Agent 协作协议与 AI 工作流。
+I build evidence-driven systems for enterprise AI transformation, agent collaboration, and AI-native product delivery.
 
-I focus on making AI agents more **predictable, reusable, and easier to integrate into real workflows** — from individual specialist Skills to multi-agent collaboration and enterprise AI applications.
+## The question behind the work
 
-## 🚀 Flagship Project
+> How do we turn ambiguous business work into AI systems that are verifiable, governable, recoverable, and actually usable?
 
-### [kang-agent-collab](https://github.com/KanG-ciyuan/kang-agent-collab)
+The model is rarely the hard part. The hard part is deciding who owns a piece of state, what counts as
+proof that a task is finished, what happens when a handoff is interrupted, and which decisions a human
+still has to make. Ambiguous work has to become an explicit contract before anyone can trust automation
+with it.
 
-An agent-agnostic collaboration and handoff protocol for multi-agent workflows.
+Everything below is how I work on that question in pieces: diagnosing the business, defining the
+contract, building and coordinating the agents, auditing what came out. Each project is a separate
+repository with its own README, its own scope, and its own limitations.
 
-It helps different AI agents safely recover project context, verify live engineering state, continue existing work, and hand off to the next agent — without depending on complete chat history or a specific model/runtime.
+## The system at a glance
 
-**Focus:** multi-agent collaboration · handoff · recovery · Git-based engineering truth · shared project knowledge
+```text
+Enterprise Problem
+        ↓
+Enterprise AI Diagnostic
+        ↓
+Product Architecture
+Process Governance
+        ↓
+Agent Workforce
+Agent Collab
+Frontend Standard
+        ↓
+B2B UX Audit
+Product Acceptance Audit
+        ↓
+README / PPT / Reports
+```
 
-## 🧩 Agent Skill Ecosystem
+> This is an ecosystem map, not a strict runtime pipeline. The stages describe where each project sits
+> in the work, not a mandatory execution order.
 
-| Project | Purpose |
+## 1. Enterprise AI Transformation
+
+Understanding how the business actually works before automating any part of it.
+
+| Project | What it does |
 | --- | --- |
-| [kang-agent-workforce](https://github.com/KanG-ciyuan/kang-agent-workforce) | Orchestrates specialist product-development Skills with explicit delegation, handoff contracts and review gates. |
-| [kang-meta-skill](https://github.com/KanG-ciyuan/kang-meta-skill) | Researches, creates, evaluates and publishes reusable Agent Skills. |
-| [kang-product-architect](https://github.com/KanG-ciyuan/kang-product-architect) | Defines entry points, roles, permissions and completion criteria before implementation. |
-| [kang-enterprise-process-reviewer](https://github.com/KanG-ciyuan/kang-enterprise-process-reviewer) | Reviews process responsibility, evidence, handoffs, exceptions and human decision gates. |
-| [kang-product-acceptance-auditor](https://github.com/KanG-ciyuan/kang-product-acceptance-auditor) | Independent scenario-based acceptance audit of tasks, permissions, handoffs and release blockers. |
-| [kang-frontend-standard](https://github.com/KanG-ciyuan/kang-frontend-standard) | Frontend design and delivery standard for AI coding agents. |
-| [kang-b2b-ux-auditor](https://github.com/KanG-ciyuan/kang-b2b-ux-auditor) | Audits B2B task comprehension, role navigation, state feedback and recovery. |
-| [kang-ppt-skill](https://github.com/KanG-ciyuan/kang-ppt-skill) | Presentation quality standard for narrative, visual direction and evidence. |
-| [kang-github-readme](https://github.com/KanG-ciyuan/kang-github-readme) | Designs and audits repository READMEs against repository evidence and reader questions. |
+| [enterprise-ai-diagnostic-skills](https://github.com/KanG-ciyuan/enterprise-ai-diagnostic-skills) | Evidence-gated Skill chain for enterprise AI process diagnosis — from management interviews and workflow mapping to material analysis and shadow pilots. |
+| [kang-product-architect](https://github.com/KanG-ciyuan/kang-product-architect) | Defines entry points, roles, permissions, module boundaries, state ownership, handoffs and completion criteria before implementation starts. |
+| [kang-enterprise-process-reviewer](https://github.com/KanG-ciyuan/kang-enterprise-process-reviewer) | Reviews responsibility, evidence, handoffs, exceptions, authorization and human decision gates across a business process. |
+| [crm-project-review-assistant](https://github.com/KanG-ciyuan/crm-project-review-assistant) | Browser-based review assistant that turns raw CRM project Excel exports into auditable issue lists and operations review reports, parsed entirely client-side. |
 
-## 🏗️ Applied AI
+## 2. Agent Engineering Infrastructure
 
-### [CRM Project Review Assistant](https://github.com/KanG-ciyuan/crm-project-review-assistant)
+The machinery the rest of the work runs on: role coordination, the handoff contract between agents, and
+the Skill lifecycle.
 
-A browser-based review workbench that turns CRM Excel exports into auditable issue lists and operations review reports.
+| Project | What it does |
+| --- | --- |
+| [kang-agent-workforce](https://github.com/KanG-ciyuan/kang-agent-workforce) | Orchestration Skill coordinating four specialist product-development Skills with explicit role delegation, handoff contracts and review gates. |
+| [kang-agent-collab](https://github.com/KanG-ciyuan/kang-agent-collab) | Lightweight, agent-agnostic handoff protocol for AI coding agents, built on Git and shared project memory. |
+| [kang-meta-skill](https://github.com/KanG-ciyuan/kang-meta-skill) | Researches, creates, evaluates and publishes reusable Agent Skills through a governed skill-engineering workflow. |
 
-**Focus:** CRM · data quality · operational review · rule-based analysis · privacy-first browser processing
+**Flagship Infrastructure Project:** `kang-agent-collab`. The label describes its position in the
+architecture — it owns the state-transfer contract that the rest of the system hands work through — not
+its popularity. It is a file-based protocol and a Skill, deliberately not an orchestrator or a service.
 
-### [Enterprise AI Diagnostic Skills](https://github.com/KanG-ciyuan/enterprise-ai-diagnostic-skills)
+## 3. AI Product Delivery & Quality
 
-An evidence-gated Skill chain for enterprise AI diagnosis — from interviews and workflow mapping to material analysis, diagnosis and shadow pilots.
+Standards and independent audits that decide whether something already built is actually deliverable.
 
-**Focus:** enterprise AI · process diagnosis · evidence · workflow · human-in-the-loop
+| Project | What it does |
+| --- | --- |
+| [kang-frontend-standard](https://github.com/KanG-ciyuan/kang-frontend-standard) | A general frontend design and delivery standard for AI coding agents. |
+| [kang-b2b-ux-auditor](https://github.com/KanG-ciyuan/kang-b2b-ux-auditor) | B2B and SaaS UX audit Skill — task comprehension, role navigation, state feedback and recovery. |
+| [kang-product-acceptance-auditor](https://github.com/KanG-ciyuan/kang-product-acceptance-auditor) | Independent product acceptance Skill — verifies tasks, permissions, handoffs, recovery and release blockers from approved real user scenarios. |
+| [kang-ppt-skill](https://github.com/KanG-ciyuan/kang-ppt-skill) | Presentation quality standard for AI agents — narrative and visual direction before a PPTX is generated. |
+| [kang-github-readme](https://github.com/KanG-ciyuan/kang-github-readme) | Creates, audits and selectively improves repository-specific GitHub READMEs with preview-first, evidence-aware scope control. |
 
-## 📚 Earlier Work & Methodology
+## 4. Earlier Work & Methodology
 
-Some earlier projects document the thinking that eventually evolved into the current Agent Skill approach.
+Earlier experiments and methodologies that helped shape the current system.
 
-- [ai-agent-rules](https://github.com/KanG-ciyuan/ai-agent-rules) — a structured execution discipline for AI agents, built around staged confirmation gates.
-- [workflow-five-steps](https://github.com/KanG-ciyuan/workflow-five-steps) — a five-step methodology for designing AI workflows on platforms such as Coze, n8n and Dify.
+| Project | What it does |
+| --- | --- |
+| [ai-agent-rules](https://github.com/KanG-ciyuan/ai-agent-rules) | Execution discipline for AI agents built around a five-stage confirmation pipeline, aimed at reducing misunderstanding and rework. |
+| [workflow-five-steps](https://github.com/KanG-ciyuan/workflow-five-steps) | A five-step methodology for designing AI workflows on platforms such as Coze, n8n and Dify. |
+| [renovation-agent](https://github.com/KanG-ciyuan/renovation-agent) | A zero-dependency Node.js demo that turns a free-text renovation-consultation message into a structured sales lead, with optional Coze and Feishu webhook integration. |
 
-These are kept as part of the evolution of the methodology rather than treated as actively developed products.
+## What this page is
 
-## 🎯 Current Focus
+This is the account's profile repository. It contains this `README.md`, its Simplified Chinese
+counterpart `README.zh-CN.md`, and nothing else — no source code, no build, no test suite, no CI, no
+version. The software lives in the 15 project repositories above; follow a link to run, read or audit
+any of it.
 
-- Agent-agnostic collaboration protocols
-- Reusable and testable Agent Skills
-- Multi-agent handoff and project recovery
-- Human-in-the-loop enterprise AI workflows
-- Turning AI prototypes into reliable working systems
+## Evidence & limitations
+
+- `VERIFIED` — All 15 project links on this page resolve to public repositories. Each was checked
+  individually with `gh repo view KanG-ciyuan/<repo> --json name,visibility` and confirmed with
+  `gh api repos/KanG-ciyuan/<repo>`.
+- `VERIFIED` — All 15 projects listed above are MIT-licensed. This profile repository is not: it has no
+  `LICENSE` file, and no license is claimed for it.
+- `HISTORICAL` — `ai-agent-rules` and `workflow-five-steps` are the two oldest projects in the account
+  (last pushed 2026-06-23 and 2026-06-26, against 2026-09-14 for the current Skills). They are kept as
+  part of how the methodology evolved rather than as actively developed products.
+- `TO_VERIFY` — The descriptions above summarise what each project states about its own scope.
+  Behavioural claims, test results and limitations live in that project's own repository and evidence
+  section, and this page does not re-verify them.
+- `TO_VERIFY` — `renovation-agent` is a local demo, not a deployment: it has no authentication and no
+  test suite, its Coze reply path is wired but has never been demonstrated, and its Feishu webhook push
+  has not been observed succeeding.
+- This page makes no adoption, usage, popularity or community claim. Projects are listed by the role
+  they play in the work, which is an editorial placement and not a measured ranking — including the
+  flagship label in section 2.
+- No website, contact address or location is published here.
+
+## License
+
+This profile repository has no `LICENSE` file, so no license is claimed for it. Each project listed
+above is licensed individually, and all 15 of them are MIT.
 
 ---
 
