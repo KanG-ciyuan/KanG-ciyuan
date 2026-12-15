@@ -1,13 +1,15 @@
 <!-- Native GitHub Markdown README. Published 2026-12-15. A separate standalone HTML visual study is not what GitHub renders. -->
 # Kang
 
-### AI Application Builder · Agent Workflow Designer
+### AI Builder & Practitioner
 
-**I turn ambiguous enterprise work into evidence-led AI applications and agent workflows.**
+**Exploring the boundaries of AI and turning ideas into products that work.**
 
 [简体中文](README.zh-CN.md)
 
-I come from CRM and sales operations. Today I work where business workflows meet AI: understanding how work actually happens, separating evidence from inference, and building systems that keep people in control of the decisions that matter.
+I explore the intersection of AI and the real world, with a focus on AI applications, agent systems, product design, and human-AI collaboration. Rather than simply discussing what technology could achieve, I enjoy making ambitious ideas possible through hands-on experimentation and continuous iteration.
+
+Stay curious. Keep building. Validate ideas through results.
 
 ## Selected work
 
