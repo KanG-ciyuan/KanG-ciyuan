@@ -13,11 +13,11 @@ I come from CRM and sales operations. Today I work where business workflows meet
 
 ### 01 · 见微 — Enterprise AI workflow diagnosis
 
-**[Public method and skills →](https://github.com/KanG-ciyuan/enterprise-ai-diagnostic-skills)**
+**[Public method and skills →](https://github.com/KanG-ciyuan/enterprise-ai-diagnostic-methods)**
 
 见微 maps how work really happens, grades the evidence behind it, and turns the result into a conditional path for testing AI in a bounded pilot. Its foundations are five evidence levels (E1–E5), named human verification, explicit role boundaries and evidence gates.
 
-**Current:** a public method and a working local prototype validated on synthetic flows.
+**Current:** open methods and two documentation-only skills. The closed-source prototype has been tested locally on synthetic workflows.
 
 ![见微 public homepage](assets/profile/jianwei-home.png)
 

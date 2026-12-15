@@ -13,11 +13,11 @@
 
 ### 01 · 见微 — 企业 AI 流程诊断
 
-**[公开方法与 Skill →](https://github.com/KanG-ciyuan/enterprise-ai-diagnostic-skills)**
+**[公开方法与 Skill →](https://github.com/KanG-ciyuan/enterprise-ai-diagnostic-methods)**
 
 见微把工作真实发生的方式梳理出来，为每条证据分级，再把结果转化为在有限试点中测试 AI 的条件式路径。它的基础是五级证据（E1–E5）、具名的人工核验、明确的角色边界和证据门。
 
-**当前：** 一套公开方法，以及经合成流程验证的可运行本地原型。
+**当前：** 公开诊断方法与两个文档型 Skill。闭源产品原型已在本地用合成流程测试。
 
 ![见微公开首页](assets/profile/jianwei-home.png)
 
