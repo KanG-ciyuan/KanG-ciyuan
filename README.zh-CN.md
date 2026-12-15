@@ -1,104 +1,70 @@
-# Kang — Kang 开源 AI 体系
+<!-- GitHub 原生 Markdown README。2026-12-15 发布。独立的 HTML 视觉预览不是 GitHub 实际渲染效果。 -->
+# Kang
 
-[English](README.md) | 简体中文
+### 企业 AI 应用设计与实施 · Agent 工作流设计
 
-我在构建面向企业 AI 转型、Agent 协作和 AI 原生产品交付的证据驱动系统。
+**把真实业务问题，做成可执行、可协作、可验证的 AI 应用与 Agent 工作流。**
 
-## 这套工作背后的一个问题
+[English](README.md)
 
-> 怎样把模糊、复杂的企业工作，转化成可验证、可治理、可恢复，而且真正能够投入使用的 AI 系统？
+我有 CRM 与销售运营背景。今天，我工作在业务流程与 AI 的交界处：弄清工作真正如何进行，把事实与推断分开，并构建让关键决定始终由人掌握的系统。
 
-模型很少是难点。难点在于：某一份状态归谁所有，什么才算任务真正完成的证据，交接被打断时会发生什么，以及哪些决定仍然必须由人来做。模糊的工作必须先变成一份显式的契约，才谈得上把自动化交给它。
+## 精选项目
 
-下面所有内容，就是我分块推进这个问题的结果：诊断业务、定义契约、构建并协同 Agent、审计产出。每个项目都是独立仓库，有自己的 README、自己的范围，也有自己的局限。
+### 01 · 见微 — 企业 AI 流程诊断
 
-## 体系全貌
+**[公开方法与 Skill →](https://github.com/KanG-ciyuan/enterprise-ai-diagnostic-skills)**
 
-```text
-企业问题
-        ↓
-企业 AI 诊断
-        ↓
-产品架构
-流程治理
-        ↓
-Agent 数字员工团队
-Agent 协作
-前端标准
-        ↓
-B2B 体验审计
-产品验收审计
-        ↓
-README / PPT / 报告
-```
+见微把工作真实发生的方式梳理出来，为每条证据分级，再把结果转化为在有限试点中测试 AI 的条件式路径。它的基础是五级证据（E1–E5）、具名的人工核验、明确的角色边界和证据门。
 
-> 这是一张生态地图，不是严格的运行时流水线。各阶段描述的是项目所处的工作位置，而不是强制的执行顺序。
+**当前：** 一套公开方法，以及经合成流程验证的可运行本地原型。
 
-## 1. 企业 AI 转型
+![见微公开首页](assets/profile/jianwei-home.png)
 
-在自动化任何环节之前，先弄清业务真实如何运转。
+<sub>公开入口 enterprise-ai-diagnostic.pages.dev · 截图于 2026-12-15。</sub>
 
-| 项目 | 作用 |
-| --- | --- |
-| [enterprise-ai-diagnostic-skills](https://github.com/KanG-ciyuan/enterprise-ai-diagnostic-skills) | 证据门驱动的企业 AI 流程诊断 Skill 链 —— 从管理层访谈、流程映射，到材料分析、诊断结论与影子试点。 |
-| [kang-product-architect](https://github.com/KanG-ciyuan/kang-product-architect) | 在动手实现之前，定义入口、角色、权限、模块边界、状态归属、交接与完成标准。 |
-| [kang-enterprise-process-reviewer](https://github.com/KanG-ciyuan/kang-enterprise-process-reviewer) | 审查业务流程中的责任划分、证据、交接、例外、授权与人工决策门。 |
-| [crm-project-review-assistant](https://github.com/KanG-ciyuan/crm-project-review-assistant) | 浏览器端复核助手：把原始的 CRM 项目 Excel 导出转成可审计的问题清单与运营复核报告，全部在客户端解析。 |
+### 02 · KanG-World-Class-Product-Design
 
-## 2. Agent 工程基础设施
+**[产品设计 Skill →](https://github.com/KanG-ciyuan/KanG-World-Class-Product-Design)**
 
-其余工作赖以运行的基础设施：角色协同、Agent 之间的交接契约，以及 Skill 生命周期。
+面向原创设计、重构、审计、独立复核与最终验收的可移植设计 Skill。它把视觉质量、易用性、动效、无障碍、性能与业务正确性分开设为独立门禁。
 
-| 项目 | 作用 |
-| --- | --- |
-| [kang-agent-workforce](https://github.com/KanG-ciyuan/kang-agent-workforce) | 编排型 Skill：协调四个产品研发方向的专家 Skill，包含显式的角色委派、交接契约与复核关卡。 |
-| [kang-agent-collab](https://github.com/KanG-ciyuan/kang-agent-collab) | 轻量、与具体 Agent 无关（agent-agnostic）的交接协议，面向 AI 编码 Agent，基于 Git 与共享项目记忆。 |
-| [kang-meta-skill](https://github.com/KanG-ciyuan/kang-meta-skill) | 通过受治理的 Skill 工程流程，研究、创建、评估并发布可复用的 Agent Skill。 |
+5 种任务模式 · 26 项设计维度与 20 项进阶检查 · 证据门 · 复核模板。
 
-**旗舰基础设施项目：** `kang-agent-collab`。这个标签描述的是它在架构中的位置 —— 整个体系交接工作所依赖的状态转移契约由它承载 —— 而不是它的受欢迎程度。它是一个基于文件的协议与 Skill，刻意不做编排器，也不做服务。
+**现已公开：** MIT；包校验通过；包含 14 条合成行为场景规格。完整行为评测是下一步。
 
-## 3. AI 产品交付与质量
+### 03 · kang-meta-skill
 
-判断一个已经做出来的东西是否真的可交付：相关的标准与独立审计。
+**[Skill 工程治理系统 →](https://github.com/KanG-ciyuan/kang-meta-skill)**
 
-| 项目 | 作用 |
-| --- | --- |
-| [kang-frontend-standard](https://github.com/KanG-ciyuan/kang-frontend-standard) | 面向 AI 编码 Agent 的通用前端设计与交付标准。 |
-| [kang-b2b-ux-auditor](https://github.com/KanG-ciyuan/kang-b2b-ux-auditor) | B2B 与 SaaS 体验审计 Skill —— 任务理解、角色导航、状态反馈与恢复。 |
-| [kang-product-acceptance-auditor](https://github.com/KanG-ciyuan/kang-product-acceptance-auditor) | 独立的产品验收 Skill —— 基于已确认的真实用户场景，核验任务、权限、交接、恢复与发布阻塞项。 |
-| [kang-ppt-skill](https://github.com/KanG-ciyuan/kang-ppt-skill) | 面向 AI Agent 的演示文稿质量标准 —— 在生成 PPTX 之前先确定叙事与视觉方向。 |
-| [kang-github-readme](https://github.com/KanG-ciyuan/kang-github-readme) | 创建、审计并有选择地改进具体仓库的 GitHub README，采用 preview-first、证据感知的范围控制。 |
+方法背后的方法：Agent Skill 的先前研究、触发边界、评估与受治理的发布。它把 Skill 当成需要维护的系统，而不是一段提示词。
 
-## 4. 早期工作与方法论
+**公开 v2.0.0：** 47 项包与契约测试 · 23 条触发 fixtures 在确定性评分器下通过。
 
-早期实验与方法论，它们帮助塑造了当前的体系。
+## 在实验室里
 
-| 项目 | 作用 |
-| --- | --- |
-| [ai-agent-rules](https://github.com/KanG-ciyuan/ai-agent-rules) | 面向 AI Agent 的执行规范，围绕五阶段确认流水线，目标是减少理解偏差与返工。 |
-| [workflow-five-steps](https://github.com/KanG-ciyuan/workflow-five-steps) | 用于设计 AI 工作流的五步法，适用于 Coze、n8n、Dify 等平台。 |
-| [renovation-agent](https://github.com/KanG-ciyuan/renovation-agent) | 零依赖的 Node.js demo：把一段自由文本的装修咨询转成结构化销售线索，可选接入 Coze 与飞书 Webhook。 |
+**检索与证据充分性。** 我在六份合成制度文档上做检索评估——93 个条款、9 种切片策略——从 embedding 一直到证据充分性判断。这是离线研究；公开综述正在整理。
 
-## 这个页面是什么
+**视觉实验。** 确定性的 Canvas 动效、原创合成声音与演示设计——一条独立的创作线。
 
-这是账号的 profile 仓库。它只包含本 `README.md`、对应的简体中文版 `README.zh-CN.md`，没有别的东西 —— 没有源码、没有构建、没有测试套件、没有 CI、也没有版本号。软件都在上面那 15 个项目仓库里；要运行、阅读或审计其中任何一个，请点进对应链接。
+## 我怎么工作
 
-## 证据与边界
+- 从工作开始，不从模型开始。
+- 分开事实、推断与判断。
+- 让边界、交接和例外可见。
+- 每个说法都要有证据支撑。
+- 把 AI 当作协作者，并对结果负责。
 
-- `VERIFIED` —— 本页 15 个项目链接全部指向公开仓库。每个链接都用 `gh repo view KanG-ciyuan/<repo> --json name,visibility` 单独检查，并用 `gh api repos/KanG-ciyuan/<repo>` 复核。
-- `VERIFIED` —— 上列 15 个项目均采用 MIT 许可证。本 profile 仓库不是：它没有 `LICENSE` 文件，也不对其声明任何许可证。
-- `HISTORICAL` —— `ai-agent-rules` 与 `workflow-five-steps` 是账号中最早的两个项目（最后推送时间为 2026-06-23 与 2026-06-26，而当前这些 Skill 为 2026-09-14）。它们被保留为方法论演进的一部分，而不是仍在积极开发的产品。
-- `TO_VERIFY` —— 上述描述是对各项目自身范围说明的概括。行为层面的结论、测试结果与局限，属于各项目自己的仓库与证据章节，本页不重新验证。
-- `TO_VERIFY` —— `renovation-agent` 是本地 demo，不是已部署系统：没有鉴权，也没有测试套件；它的 Coze 回复链路已接好但从未被演示过，飞书 Webhook 推送也未被观察到成功。
-- 本页不对采用度、使用量、受欢迎程度或社区做任何声明。项目按其在工作中承担的角色排列，这是编辑性的位置安排，不是经过测量的排名 —— 第 2 节里的旗舰标签同样如此。
-- 本页不发布网站、联系地址或所在地。
+## 关于 AI 协作
 
-## 开源许可证
+AI 是工作中的协作者。Codex、Claude Code、DeepSeek Harness 等工具帮我探索、批评、写代码与测试。目标、约束与验收标准由我设定，我对交付出去的内容负责。生产工程、安全与运维需要时，我会请专业人员共同参与。
 
-本 profile 仓库没有 `LICENSE` 文件，因此不对其声明任何许可证。上列每个项目分别授权，且全部 15 个均采用 MIT 许可证。
+## 更多公开工作
+
+- **CRM 运营复盘助手**——面向早期 CRM 复盘的浏览器本地 Demo。确定性规则、人工复核；没有 AI，不回写 CRM。[仓库](https://github.com/KanG-ciyuan/crm-project-review-assistant)
+- **前端标准**——前端实现与浏览器验收的补充标准。[仓库](https://github.com/KanG-ciyuan/kang-frontend-standard)
+- **CinePPT**——面向证据感知与动态表达的演示设计方法。[仓库](https://github.com/KanG-ciyuan/kang-cineppt)
 
 ---
 
-> I care less about making agents look autonomous, and more about making their work **recoverable, verifiable, and useful**.
-
-> 比起让 Agent 看起来更自主，我更在意让它们的工作**可恢复、可验证、真正有用**。
+**证据在前，边界可见，由人负责。**
